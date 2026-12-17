@@ -7,7 +7,7 @@ class QuarterNoteTest {
 
   @Test def testUnicodeSymbol(): Unit = {
     println("symbolUnicode")
-    val note = new WholeNote
+    val note = new QuarterNote
     val expected = ('\uD834', '\uDD5F')
     val actual = note.symbolUnicode
     assertEquals(expected, actual)
