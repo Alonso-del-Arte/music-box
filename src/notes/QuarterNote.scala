@@ -6,6 +6,6 @@ class QuarterNote extends MusicalNote {
   override def symbolFinaleFont: Char = '?'
 
   // TODO: Write tests for this
-  def symbolUnicode: (Char, Char) = ('?', '?')
+  def symbolUnicode: (Char, Char) = ('?', 'X')
 
 }
