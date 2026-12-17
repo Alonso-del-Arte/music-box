@@ -1,5 +1,8 @@
 # Music Box
 
+The tune I intend to use for the demonstration in `Main` comes from Ludwig van 
+Beethoven's Bagatelle in G major, Opus 126, No. 5.
+
 WORK IN PROGRESS
 
 Java 21, Scala 2.12. No SBT.
