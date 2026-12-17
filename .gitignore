@@ -146,7 +146,6 @@ Temporary Items
 # .gitignore File' if you use 'Update' option)
 .idea/
 .out/
-*.iml
 
 # eclipse project file
 .settings/
