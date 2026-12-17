@@ -5,7 +5,6 @@ class SixteenthNote extends MusicalNote {
   // TODO: Write tests for this
   override def symbolFinaleFont: Char = '?'
 
-  // TODO: Write tests for this
-  def symbolUnicode: (Char, Char) = ('?', 'X')
+  def symbolUnicode: (Char, Char) = ('\uD834', '\uDD61')
 
 }
