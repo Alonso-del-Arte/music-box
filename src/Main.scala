@@ -1,4 +1,5 @@
-import javax.sound.midi.{MidiChannel, MidiUnavailableException, Synthesizer}
+import javax.sound.midi.{Instrument, MidiChannel, MidiUnavailableException,
+  Synthesizer}
 
 object Main {
   def main(args: Array[String]): Unit = {
