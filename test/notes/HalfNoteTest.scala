@@ -10,7 +10,8 @@ class HalfNoteTest {
     val note = new HalfNote
     val expected = ('\uD834', '\uDD5E')
     val actual = note.symbolUnicode
-    assertEquals(expected, actual)
+    val message = s"Surrogates for ${expected._1}${expected._2}"
+    assertEquals(expected, actual, message)
   }
 
 }
