@@ -9,9 +9,9 @@ class QuarterNoteTest {
     println("symbolUnicode")
     val pitch = MusicalNoteTest.choosePitch()
     val note = new QuarterNote(pitch)
-    val expected = ('\uD834', '\uDD5F')
+    val expected = "\uD834\uDD5F"
     val actual = note.symbolUnicode
-    val message = s"Surrogates for ${expected._1}${expected._2}"
+    val message = "Surrogates for quarter note"
     assertEquals(expected, actual, message)
   }
 
