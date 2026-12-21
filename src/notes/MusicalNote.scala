@@ -1,6 +1,8 @@
 package notes
 
-abstract class MusicalNote {
+import tuner.Pitch
+
+abstract class MusicalNote(pitch: Pitch) {
 
   def symbolFinaleFont: String
 

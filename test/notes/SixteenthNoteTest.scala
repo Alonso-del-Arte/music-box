@@ -7,7 +7,8 @@ class SixteenthNoteTest {
 
   @Test def testUnicodeSymbol(): Unit = {
     println("symbolUnicode")
-    val note = new SixteenthNote
+    val pitch = MusicalNoteTest.choosePitch()
+    val note = new SixteenthNote(pitch)
     val expected = ('\uD834', '\uDD61')
     val actual = note.symbolUnicode
     val message = s"Surrogates for ${expected._1}${expected._2}"

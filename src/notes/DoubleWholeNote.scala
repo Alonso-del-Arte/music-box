@@ -1,6 +1,8 @@
 package notes
 
-class DoubleWholeNote extends MusicalNote {
+import tuner.Pitch
+
+class DoubleWholeNote(pitch: Pitch) extends MusicalNote(pitch) {
 
   // TODO: Write tests for this
   override def symbolFinaleFont: String = "Char = '?'"
