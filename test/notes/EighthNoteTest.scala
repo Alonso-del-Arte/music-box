@@ -9,9 +9,9 @@ class EighthNoteTest {
     println("symbolUnicode")
     val pitch = MusicalNoteTest.choosePitch()
     val note = new EighthNote(pitch)
-    val expected = ('\uD834', '\uDD60')
+    val expected = "\uD834\uDD60"
     val actual = note.symbolUnicode
-    val message = s"Surrogates for ${expected._1}${expected._2}"
+    val message = "Surrogates for eighth note symbol"
     assertEquals(expected, actual, message)
   }
 
