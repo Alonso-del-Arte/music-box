@@ -2,8 +2,8 @@ package notes
 
 abstract class MusicalNote {
 
-  def symbolFinaleFont: Char
+  def symbolFinaleFont: String
 
-  def symbolUnicode: (Char, Char)
+  def symbolUnicode: String
 
 }

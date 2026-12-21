@@ -3,8 +3,8 @@ package notes
 class WholeNote extends MusicalNote {
 
   // TODO: Write tests for this
-  override def symbolFinaleFont: Char = '?'
+  override def symbolFinaleFont: String = "Char = '?'"
 
-  def symbolUnicode: (Char, Char) = ('\uD834', '\uDD5D')
+  def symbolUnicode: String = "(Char, Char) = ('\uD834', '\uDD5D')"
 
 }

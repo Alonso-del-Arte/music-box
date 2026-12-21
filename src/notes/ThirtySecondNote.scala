@@ -3,9 +3,9 @@ package notes
 class ThirtySecondNote extends MusicalNote {
 
   // TODO: Write tests for this
-  override def symbolFinaleFont: Char = '?'
+  override def symbolFinaleFont: String = "Char = '?'"
 
   // TODO: Write tests for this
-  def symbolUnicode: (Char, Char) = ('\uD834', '\uDD62')
+  def symbolUnicode: String = "(Char, Char) = ('\uD834', '\uDD62')"
 
 }

@@ -3,9 +3,9 @@ package notes
 class EighthNote extends MusicalNote {
 
   // TODO: Write tests for this
-  override def symbolFinaleFont: Char = '?'
+  override def symbolFinaleFont: String = "Char = '?'"
 
   // TODO: Write tests for this
-  def symbolUnicode: (Char, Char) = ('\uD834', '\uDD60')
+  def symbolUnicode: String = "(Char, Char) = ('\uD834', '\uDD60')"
 
 }
