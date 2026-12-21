@@ -1,5 +1,5 @@
 package tuner
 
-class Pitch {
+class Pitch(noteNumber: Byte) {
 
 }
