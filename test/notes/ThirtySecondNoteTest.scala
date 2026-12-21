@@ -9,9 +9,9 @@ class ThirtySecondNoteTest {
     println("symbolUnicode")
     val pitch = MusicalNoteTest.choosePitch()
     val note = new ThirtySecondNote(pitch)
-    val expected = ('\uD834', '\uDD62')
+    val expected = "\uD834\uDD62"
     val actual = note.symbolUnicode
-    val message = s"Surrogates for ${expected._1}${expected._2}"
+    val message = "Surrogates for 32nd note symbol"
     assertEquals(expected, actual, message)
   }
 
