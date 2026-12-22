@@ -2,7 +2,7 @@ package tuner
 
 import java.util.Locale
 
-class Pitch(noteNumber: Byte) {
+class Pitch(val noteNumber: Byte) {
 
   // TODO: Write tests for this
   def name(key: Key): String = "NOT IMPLEMENTED YET"
