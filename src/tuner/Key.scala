@@ -8,6 +8,6 @@ class Key(sharps: Byte, isMajor: Boolean = true) {
   def name(locale: Locale): String = "NOT IMPLEMENTED YET"
 
   // TODO: Write tests for this
-  def nameASCII: String = "NOT IMPLEMENTED YET"
+  def nameASCII: String = "IMPLEMENTED NOT YET"
 
 }
