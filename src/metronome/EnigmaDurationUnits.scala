@@ -1,5 +1,5 @@
 package metronome
 
-class EnigmaDurationUnits {
+class EnigmaDurationUnits(val count: Int) {
 
 }
