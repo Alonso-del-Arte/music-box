@@ -3,6 +3,24 @@ package metronome
 import org.junit.jupiter.api.Assertions._
 import org.junit.jupiter.api.Test
 
+import scala.util.Random
+
 class EnigmaDurationUnitsTest {
+
+  @Test def testConstructorRejectsNegativeCount(): Unit = {
+    val badCount = -Random.nextInt(4096) - 1
+    val message = s"Constructor should've rejected count $badCount"
+    val t = assertThrows(classOf[IllegalArgumentException], () => {
+      val badInstance = new EnigmaDurationUnits(badCount)
+      println(s"$message, not given ${badInstance.toString}")
+    }, message)
+    val excMsg = t.getMessage
+    assert(excMsg != null, "Exception message should not be null")
+    assert(!excMsg.isBlank, "Exception message should not be blank")
+    val numStr = badCount.toString
+    val containsMsg = s"Exception message should contain $numStr"
+    assert(excMsg.contains(numStr), containsMsg)
+    println(excMsg)
+  }
 
 }
