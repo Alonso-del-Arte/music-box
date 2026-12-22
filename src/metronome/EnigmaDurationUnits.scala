@@ -6,6 +6,8 @@ class EnigmaDurationUnits(val count: Int) {
     throw new IllegalArgumentException(excMsg)
   }
 
-  override def toString: String = "1 EDU"
+  override def toString: String = {
+    if (this.count == 1) "1 EDU" else s"${this.count} EDUs"
+  }
 
 }
