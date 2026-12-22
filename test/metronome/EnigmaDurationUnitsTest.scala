@@ -23,6 +23,13 @@ class EnigmaDurationUnitsTest {
     assertEquals(expected, actual)
   }
 
+  @Test def testReferentialEquality(): Unit = {
+    val count = Random.nextInt(4096) + 1
+    val instance = new EnigmaDurationUnits(count)
+    val message = s"${instance.toString} should be equal to itself"
+    assert(instance.equals(instance), message)
+  }
+
   @Test def testConstructorRejectsNegativeCount(): Unit = {
     val badCount = -Random.nextInt(4096) - 1
     val message = s"Constructor should've rejected count $badCount"
