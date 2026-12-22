@@ -14,6 +14,15 @@ class EnigmaDurationUnitsTest {
     assertEquals(expected, actual)
   }
 
+  @Test def testToString(): Unit = {
+    println("toString")
+    val count = 2 + Random.nextInt(4095)
+    val instance = new EnigmaDurationUnits(count)
+    val expected = s"$count EDUs"
+    val actual = instance.toString
+    assertEquals(expected, actual)
+  }
+
   @Test def testConstructorRejectsNegativeCount(): Unit = {
     val badCount = -Random.nextInt(4096) - 1
     val message = s"Constructor should've rejected count $badCount"
