@@ -1,5 +1,13 @@
 package tuner
 
-class Key {
+import java.util.Locale
+
+class Key(sharps: Byte, isMajor: Boolean = true) {
+
+  // TODO: Write tests for this
+  def name(locale: Locale): String = "NOT IMPLEMENTED YET"
+
+  // TODO: Write tests for this
+  def nameASCII: String = "NOT IMPLEMENTED YET"
 
 }
