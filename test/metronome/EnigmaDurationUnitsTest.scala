@@ -7,6 +7,13 @@ import scala.util.Random
 
 class EnigmaDurationUnitsTest {
 
+  @Test def testToStringOneEDU(): Unit = {
+    val instance = new EnigmaDurationUnits(1)
+    val expected = "1 EDU"
+    val actual = instance.toString
+    assertEquals(expected, actual)
+  }
+
   @Test def testConstructorRejectsNegativeCount(): Unit = {
     val badCount = -Random.nextInt(4096) - 1
     val message = s"Constructor should've rejected count $badCount"
