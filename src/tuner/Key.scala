@@ -2,7 +2,7 @@ package tuner
 
 import java.util.Locale
 
-class Key(sharps: Byte, isMajor: Boolean = true) {
+class Key(val sharps: Byte, val isMajor: Boolean = true) {
 
   // TODO: Write tests for this
   def name(locale: Locale): String = "NOT IMPLEMENTED YET"
