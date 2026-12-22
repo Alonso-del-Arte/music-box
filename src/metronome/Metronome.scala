@@ -1,0 +1,5 @@
+package metronome
+
+object Metronome {
+
+}
