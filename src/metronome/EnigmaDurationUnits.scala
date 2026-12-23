@@ -3,7 +3,8 @@ package metronome
 object EnigmaDurationUnits {
 
   // TODO: Write tests for this
-  def apply(count: Int): EnigmaDurationUnits = new EnigmaDurationUnits(5)
+  def apply(count: Int): EnigmaDurationUnits =
+    new EnigmaDurationUnits(Int.MaxValue)
 
 }
 
