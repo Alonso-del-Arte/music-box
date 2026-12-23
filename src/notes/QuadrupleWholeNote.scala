@@ -9,7 +9,7 @@ class QuadrupleWholeNote(pitch: Pitch) extends MusicalNote(pitch) {
   override def symbolFinaleFont: String = "Char = '???'"
 
   // TODO: Write tests for this
-  def symbolUnicode: String = "('X', '?')"
+  override def symbolUnicode: String = "('X', '?')"
 
   // TODO: Write tests for this
   override def reckonEDUs: EnigmaDurationUnits = new EnigmaDurationUnits(1)

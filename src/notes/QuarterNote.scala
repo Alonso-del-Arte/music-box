@@ -9,7 +9,7 @@ class QuarterNote(pitch: Pitch) extends MusicalNote(pitch) {
   override def symbolFinaleFont: String = "Char = '?'"
 
   // TODO: Write tests for this
-  def symbolUnicode: String = "\uD834\uDD5F"
+  override def symbolUnicode: String = "\uD834\uDD5F"
 
   // TODO: Write tests for this
   override def reckonEDUs: EnigmaDurationUnits = new EnigmaDurationUnits(1)

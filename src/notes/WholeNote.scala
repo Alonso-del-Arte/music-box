@@ -8,7 +8,7 @@ class WholeNote(pitch: Pitch) extends MusicalNote(pitch) {
   // TODO: Write tests for this
   override def symbolFinaleFont: String = "Char = '?'"
 
-  def symbolUnicode: String = "\uD834\uDD5D"
+  override def symbolUnicode: String = "\uD834\uDD5D"
 
   // TODO: Write tests for this
   override def reckonEDUs: EnigmaDurationUnits = new EnigmaDurationUnits(1)
