@@ -5,6 +5,12 @@ import org.junit.jupiter.api.Test
 
 import scala.util.Random
 
+object EnigmaDurationUnitsTest {
+
+  def passThrough(obj: Any): Any = obj
+
+}
+
 class EnigmaDurationUnitsTest {
 
   @Test def testToStringOneEDU(): Unit = {
@@ -36,6 +42,18 @@ class EnigmaDurationUnitsTest {
     val message = s"${instance.toString} should not equal null"
     assert(!instance.equals(null), message)
   }
+
+  @Test def testNotEqualsDiffClass(): Unit = {
+    val count = Random.nextInt(4096) + 1
+    val instance = new EnigmaDurationUnits(count)
+    val obj = EnigmaDurationUnitsTest.passThrough(this)
+    val message = s"${instance.toString} should not equal ${obj.toString}"
+    assert(!instance.equals(obj), message)
+  }
+
+  // TODO: Test hashCode( )
+
+  // TODO: Test apply( )
 
   @Test def testConstructorRejectsNegativeCount(): Unit = {
     val badCount = -Random.nextInt(4096) - 1
