@@ -68,7 +68,18 @@ class EnigmaDurationUnitsTest {
     assertEquals(someEDUs, sameEDUs)
   }
 
-  // TODO: Test hashCode( )
+  @Test def testHashCode(): Unit = {
+    println("hashCode")
+    val step = 64
+    val start = 2048 + step * Random.nextInt(step)
+    val end = start + 4096
+    val instances = (start to end by step).map(new EnigmaDurationUnits(_))
+    val hashes = instances.map(_.hashCode()).toSet
+    val expected = instances.size
+    val actual = hashes.size
+    val message = s"There should be $expected hashes for as many instances"
+    assertEquals(expected, actual, message)
+  }
 
   @Test def testApply(): Unit = {
     println("apply")
