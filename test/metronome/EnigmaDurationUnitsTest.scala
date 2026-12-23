@@ -51,6 +51,15 @@ class EnigmaDurationUnitsTest {
     assert(!instance.equals(obj), message)
   }
 
+  @Test def testNotEqualsDiffEDUCount(): Unit = {
+    val countA = Random.nextInt(4096) + 1
+    val countB = countA + Random.nextInt(4096) + 1
+    val someEDUs = new EnigmaDurationUnits(countA)
+    val diffEDUs = new EnigmaDurationUnits(countB)
+    val message = s"${someEDUs.toString} should not equal ${diffEDUs.toString}"
+    assert(!someEDUs.equals(diffEDUs), message)
+  }
+
   // TODO: Test hashCode( )
 
   // TODO: Test apply( )
