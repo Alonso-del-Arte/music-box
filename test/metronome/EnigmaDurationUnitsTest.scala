@@ -70,7 +70,13 @@ class EnigmaDurationUnitsTest {
 
   // TODO: Test hashCode( )
 
-  // TODO: Test apply( )
+  @Test def testApply(): Unit = {
+    println("apply")
+    val count = Random.nextInt(4096) + 1
+    val expected = new EnigmaDurationUnits(count)
+    val actual = EnigmaDurationUnits(count)
+    assertEquals(expected, actual)
+  }
 
   @Test def testConstructorRejectsNegativeCount(): Unit = {
     val badCount = -Random.nextInt(4096) - 1
