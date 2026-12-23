@@ -1,5 +1,12 @@
 package metronome
 
+object EnigmaDurationUnits {
+
+  // TODO: Write tests for this
+  def apply(count: Int): EnigmaDurationUnits = new EnigmaDurationUnits(5)
+
+}
+
 /**
  * Holds a number of Enigma Duration Units (EDUs), which is how the Finale music
  * notation program measures the duration of all notes. An unmodified quarter
