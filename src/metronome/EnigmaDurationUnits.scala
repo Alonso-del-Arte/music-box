@@ -25,7 +25,11 @@ class EnigmaDurationUnits(val count: Int) extends Ordered[EnigmaDurationUnits] {
   // TODO: Write tests for this
   override def compare(that: EnigmaDurationUnits): Int = 0
 
-  override def equals(obj: Any): Boolean = obj.isInstanceOf[EnigmaDurationUnits]
+  override def equals(obj: Any): Boolean = {
+    if (obj.isInstanceOf[EnigmaDurationUnits]) {
+      this.count == obj.asInstanceOf[EnigmaDurationUnits].count
+    } else false
+  }
 
   // TODO: Write tests for this
   override def hashCode(): Int = -1
