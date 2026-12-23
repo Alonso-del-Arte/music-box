@@ -60,6 +60,14 @@ class EnigmaDurationUnitsTest {
     assert(!someEDUs.equals(diffEDUs), message)
   }
 
+  @Test def testEquals(): Unit = {
+    println("equals")
+    val count = Random.nextInt(4096) + 1
+    val someEDUs = new EnigmaDurationUnits(count)
+    val sameEDUs = new EnigmaDurationUnits(count)
+    assertEquals(someEDUs, sameEDUs)
+  }
+
   // TODO: Test hashCode( )
 
   // TODO: Test apply( )
