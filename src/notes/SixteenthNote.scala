@@ -1,5 +1,6 @@
 package notes
 
+import metronome.EnigmaDurationUnits
 import tuner.Pitch
 
 class SixteenthNote(pitch: Pitch) extends MusicalNote(pitch) {
@@ -8,5 +9,8 @@ class SixteenthNote(pitch: Pitch) extends MusicalNote(pitch) {
   override def symbolFinaleFont: String = "Char = '?'"
 
   def symbolUnicode: String = "\uD834\uDD61"
+
+  // TODO: Write tests for this
+  override def reckonEDUs: EnigmaDurationUnits = new EnigmaDurationUnits(1)
 
 }

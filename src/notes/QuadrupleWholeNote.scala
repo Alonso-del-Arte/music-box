@@ -1,5 +1,6 @@
 package notes
 
+import metronome.EnigmaDurationUnits
 import tuner.Pitch
 
 class QuadrupleWholeNote(pitch: Pitch) extends MusicalNote(pitch) {
@@ -9,5 +10,8 @@ class QuadrupleWholeNote(pitch: Pitch) extends MusicalNote(pitch) {
 
   // TODO: Write tests for this
   def symbolUnicode: String = "('X', '?')"
+
+  // TODO: Write tests for this
+  override def reckonEDUs: EnigmaDurationUnits = new EnigmaDurationUnits(1)
 
 }
