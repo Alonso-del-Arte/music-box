@@ -32,8 +32,11 @@ class EnigmaDurationUnits(val count: Int) extends Ordered[EnigmaDurationUnits] {
     }
   }
 
-  // TODO: Write tests for this
-  override def hashCode(): Int = -1
+  override def hashCode(): Int = {
+    val hashHigh = this.count << 20
+    val hashLow = this.count >> 12
+    hashHigh + hashLow
+  }
 
   override def toString: String = {
     if (this.count == 1) "1 EDU" else s"${this.count} EDUs"
