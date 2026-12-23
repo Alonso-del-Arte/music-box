@@ -11,6 +11,6 @@ class SixteenthNote(pitch: Pitch) extends MusicalNote(pitch) {
   override def symbolUnicode: String = "\uD834\uDD61"
 
   // TODO: Write tests for this
-  override def reckonEDUs: EnigmaDurationUnits = new EnigmaDurationUnits(1)
+  override def reckonEDUs: EnigmaDurationUnits = EnigmaDurationUnits(13)
 
 }
