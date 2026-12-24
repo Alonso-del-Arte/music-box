@@ -81,6 +81,17 @@ class EnigmaDurationUnitsTest {
     assertEquals(expected, actual, message)
   }
 
+  @Test def testCompare(): Unit = {
+    println("compare")
+    val step = 64
+    val start = 2048 + step * Random.nextInt(step)
+    val end = start + 4096
+    val expected = (start to end by step).map(new EnigmaDurationUnits(_)).toList
+    val list = Random.shuffle(expected)
+    val actual = list.sorted
+    assertEquals(expected, actual)
+  }
+
   @Test def testApply(): Unit = {
     println("apply")
     val count = Random.nextInt(4096) + 1
