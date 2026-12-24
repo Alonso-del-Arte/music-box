@@ -9,6 +9,6 @@ abstract class MusicalNote(pitch: Pitch) {
 
   def symbolUnicode: String
 
-  def reckonEDUs: EnigmaDurationUnits
+  def countEDUs: EnigmaDurationUnits
 
 }
