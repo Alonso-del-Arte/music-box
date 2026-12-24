@@ -21,8 +21,8 @@ class EnigmaDurationUnits(val count: Int) extends Ordered[EnigmaDurationUnits] {
     throw new IllegalArgumentException(excMsg)
   }
 
-  // TODO: Write tests for this
-  override def compare(that: EnigmaDurationUnits): Int = 0
+  override def compare(other: EnigmaDurationUnits): Int =
+    this.count.compare(other.count)
 
   override def equals(obj: Any): Boolean = {
     obj match {
