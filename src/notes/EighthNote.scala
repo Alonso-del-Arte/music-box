@@ -10,7 +10,6 @@ class EighthNote(pitch: Pitch) extends MusicalNote(pitch) {
 
   override def symbolUnicode: String = "\uD834\uDD60"
 
-  // TODO: Write tests for this
-  override def countEDUs: EnigmaDurationUnits = EnigmaDurationUnits(3)
+  override def countEDUs: EnigmaDurationUnits = EnigmaDurationUnits(512)
 
 }
