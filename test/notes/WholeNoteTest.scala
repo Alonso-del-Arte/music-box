@@ -1,5 +1,7 @@
 package notes
 
+import metronome.EnigmaDurationUnits
+
 import org.junit.jupiter.api.Assertions._
 import org.junit.jupiter.api.Test
 
@@ -13,6 +15,15 @@ class WholeNoteTest {
     val actual = note.symbolUnicode
     val message = "Surrogates for whole note symbol"
     assertEquals(expected, actual, message)
+  }
+
+  @Test def testCountEDUs(): Unit = {
+    println("countEDUs")
+    val pitch = MusicalNoteTest.choosePitch()
+    val note = new WholeNote(pitch)
+    val expected = EnigmaDurationUnits(4096)
+    val actual = note.countEDUs
+    assertEquals(expected, actual)
   }
 
 }
