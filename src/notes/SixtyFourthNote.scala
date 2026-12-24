@@ -11,7 +11,6 @@ class SixtyFourthNote(pitch: Pitch) extends MusicalNote(pitch) {
   // TODO: Write tests for this
   def symbolUnicode: String = "('X', 'X')"
 
-  // TODO: Write tests for this
-  override def countEDUs: EnigmaDurationUnits = EnigmaDurationUnits(8192)
+  override def countEDUs: EnigmaDurationUnits = EnigmaDurationUnits(64)
 
 }
