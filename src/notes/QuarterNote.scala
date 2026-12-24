@@ -11,7 +11,6 @@ class QuarterNote(pitch: Pitch) extends MusicalNote(pitch) {
   // TODO: Write tests for this
   override def symbolUnicode: String = "\uD834\uDD5F"
 
-  // TODO: Write tests for this
-  override def countEDUs: EnigmaDurationUnits = EnigmaDurationUnits(11)
+  override def countEDUs: EnigmaDurationUnits = EnigmaDurationUnits(1024)
 
 }
