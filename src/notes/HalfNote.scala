@@ -10,7 +10,6 @@ class HalfNote(pitch: Pitch) extends MusicalNote(pitch) {
 
   override def symbolUnicode: String = "\uD834\uDD5E"
 
-  // TODO: Write tests for this
-  override def countEDUs: EnigmaDurationUnits = EnigmaDurationUnits(7)
+  override def countEDUs: EnigmaDurationUnits = EnigmaDurationUnits(2048)
 
 }
