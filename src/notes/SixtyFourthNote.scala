@@ -8,8 +8,7 @@ class SixtyFourthNote(pitch: Pitch) extends MusicalNote(pitch) {
   // TODO: Write tests for this
   override def symbolFinaleFont: String = "Char = '?'"
 
-  // TODO: Write tests for this
-  def symbolUnicode: String = "('X', 'X')"
+  def symbolUnicode: String = "\uD834\uDD63"
 
   override def countEDUs: EnigmaDurationUnits = EnigmaDurationUnits(64)
 
