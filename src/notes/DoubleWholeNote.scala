@@ -8,8 +8,7 @@ class DoubleWholeNote(pitch: Pitch) extends MusicalNote(pitch) {
   // TODO: Write tests for this
   override def symbolFinaleFont: String = "Char = '?'"
 
-  // TODO: Write tests for this
-  def symbolUnicode: String = "('?', 'X')"
+  def symbolUnicode: String = "\uD834\uDD5C"
 
   override def countEDUs: EnigmaDurationUnits = EnigmaDurationUnits(8192)
 
