@@ -1,5 +1,12 @@
 package tuner
 
+object KeyTest {
+
+  val SHARP_MAJOR_KEY_NAMES = Array("G major", "D major", "A major", "E major",
+    "B major", "F-sharp major", "C-sharp major")
+
+}
+
 import org.junit.jupiter.api.Assertions._
 import org.junit.jupiter.api.Test
 
