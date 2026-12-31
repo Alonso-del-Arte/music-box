@@ -8,17 +8,30 @@ class Key(val sharps: Byte, val isMajor: Boolean = true) {
   def name(locale: Locale): String = "NOT IMPLEMENTED YET"
 
   // TODO: Write tests for this
-  def nameASCII: String = if (this.sharps == 0) {
-    if (this.isMajor) "C major" else "A minor"
-  } else Math.abs(this.sharps) match {
-    case 1 => "G major"
-    case 2 => "D major"
-    case 3 => "A major"
-    case 4 => "E major"
-    case 5 => "B major"
-    case 6 => "F-sharp major"
-    case 7 => "C-sharp major"
-    case _ => "??? ????"
+  def nameASCII: String = if (this.isMajor) {
+    Math.abs(this.sharps) match {
+      case 0 => "C major"
+      case 1 => "G major"
+      case 2 => "D major"
+      case 3 => "A major"
+      case 4 => "E major"
+      case 5 => "B major"
+      case 6 => "F-sharp major"
+      case 7 => "C-sharp major"
+      case _ => "??? ????"
+    }
+  } else {
+    Math.abs(this.sharps) match {
+      case 0 => "A minor"
+      case 1 => "E minor"
+      case 2 => "B minor"
+      case 3 => "F-sharp minor"
+      case 4 => "C-sharp minor"
+      case 5 => "G-sharp minor"
+      case 6 => "D-sharp minor"
+      case 7 => "A-sharp minor"
+      case _ => "???? ???"
+    }
   }
 
 }
