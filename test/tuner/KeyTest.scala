@@ -36,4 +36,14 @@ class KeyTest {
     assertEquals(expected, actual, message)
   }
 
+  @Test def testSharpMajorKeysNameASCII(): Unit = {
+    for (sharps <- 1 to 7) {
+      val key = new Key(sharps.toByte)
+      val expected = KeyTest.SHARP_MAJOR_KEY_NAMES(sharps - 1)
+      val actual = key.nameASCII
+      val message = s"Name in ASCII for major key with $sharps sharp(s)"
+      assertEquals(expected, actual, message)
+    }
+  }
+
 }
