@@ -5,4 +5,20 @@ import org.junit.jupiter.api.Test
 
 class KeyTest {
 
+  @Test def testCMajorNameASCII(): Unit = {
+    val key = new Key(0)
+    val expected = "C major"
+    val actual = key.nameASCII
+    val message = "Name in ASCII for major key with no sharps or flats"
+    assertEquals(expected, actual, message)
+  }
+
+  @Test def testCMajorExplicitlyMajorNameASCII(): Unit = {
+    val key = new Key(0, true)
+    val expected = "C major"
+    val actual = key.nameASCII
+    val message = "Name in ASCII for major key with no sharps or flats"
+    assertEquals(expected, actual, message)
+  }
+
 }
