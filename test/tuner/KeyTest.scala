@@ -21,4 +21,12 @@ class KeyTest {
     assertEquals(expected, actual, message)
   }
 
+  @Test def testAMinorNameASCII(): Unit = {
+    val key = new Key(0, false)
+    val expected = "A minor"
+    val actual = key.nameASCII
+    val message = "Name in ASCII for minor key with no sharps or flats"
+    assertEquals(expected, actual, message)
+  }
+
 }
