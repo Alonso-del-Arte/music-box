@@ -15,6 +15,16 @@ import org.junit.jupiter.api.Test
 
 class KeyTest {
 
+  @Test def testFlatMajorKeysNameASCII(): Unit = {
+    for (flats <- 1 to 7) {
+      val key = new Key((-flats).toByte)
+      val expected = KeyTest.FLAT_MAJOR_KEY_NAMES(flats - 1)
+      val actual = key.nameASCII
+      val message = s"Name in ASCII for major key with $flats flat(s)"
+      assertEquals(expected, actual, message)
+    }
+  }
+
   @Test def testCMajorNameASCII(): Unit = {
     val key = new Key(0)
     val expected = "C major"
