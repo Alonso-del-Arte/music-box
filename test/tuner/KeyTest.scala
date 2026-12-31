@@ -56,4 +56,16 @@ class KeyTest {
     }
   }
 
+  @Test def testSharpMinorKeysNameASCII(): Unit = {
+    val minorKeyNames = Array("E minor", "B minor", "F-sharp minor",
+      "C-sharp minor", "G-sharp minor", "D-sharp minor", "A-sharp minor")
+    for (sharps <- 1 to 7) {
+      val key = new Key(sharps.toByte, false)
+      val expected = minorKeyNames(sharps - 1)
+      val actual = key.nameASCII
+      val message = s"Name in ASCII for minor key with $sharps sharp(s)"
+      assertEquals(expected, actual, message)
+    }
+  }
+
 }
