@@ -5,6 +5,9 @@ object KeyTest {
   val SHARP_MAJOR_KEY_NAMES = Array("G major", "D major", "A major", "E major",
     "B major", "F-sharp major", "C-sharp major")
 
+  val FLAT_MAJOR_KEY_NAMES = Array("F major", "B-flat major", "E-flat major",
+    "A-flat major", "D-flat major", "G-flat major", "C-flat major")
+
 }
 
 import org.junit.jupiter.api.Assertions._
