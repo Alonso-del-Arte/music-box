@@ -7,7 +7,7 @@ class Key(val sharps: Byte, val isMajor: Boolean = true) {
   // TODO: Write tests for this
   def name(locale: Locale): String = "NOT IMPLEMENTED YET"
 
-  // TODO: Write tests for this
+  // TODO: Refactor to use root locale resource bundle
   def nameASCII: String = if (this.isMajor) {
     this.sharps match {
       case -7 => "C-flat major"
@@ -28,7 +28,14 @@ class Key(val sharps: Byte, val isMajor: Boolean = true) {
       case _ => "??? ????"
     }
   } else {
-    Math.abs(this.sharps) match {
+    this.sharps match {
+      case -7 => "A-flat minor"
+      case -6 => "E-flat minor"
+      case -5 => "B-flat minor"
+      case -4 => "F minor"
+      case -3 => "C minor"
+      case -2 => "G minor"
+      case -1 => "D minor"
       case 0 => "A minor"
       case 1 => "E minor"
       case 2 => "B minor"
