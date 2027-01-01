@@ -35,6 +35,18 @@ class KeyTest {
     }
   }
 
+  @Test def testFlatMinorKeysNameASCII(): Unit = {
+    val minorKeyNames = Array("D minor", "G minor", "C minor", "F minor",
+      "B-flat minor", "E-flat minor", "A-flat minor")
+    for (flats <- 1 to 7) {
+      val key = new Key((-flats).toByte, false)
+      val expected = minorKeyNames(flats - 1)
+      val actual = key.nameASCII
+      val message = s"Name in ASCII for minor key with $flats flat(s)"
+      assertEquals(expected, actual, message)
+    }
+  }
+
   @Test def testCMajorNameASCII(): Unit = {
     val key = new Key(0)
     val expected = "C major"
