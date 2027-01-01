@@ -9,7 +9,14 @@ class Key(val sharps: Byte, val isMajor: Boolean = true) {
 
   // TODO: Write tests for this
   def nameASCII: String = if (this.isMajor) {
-    Math.abs(this.sharps) match {
+    this.sharps match {
+      case -7 => "C-flat major"
+      case -6 => "G-flat major"
+      case -5 => "D-flat major"
+      case -4 => "A-flat major"
+      case -3 => "E-flat major"
+      case -2 => "B-flat major"
+      case -1 => "F major"
       case 0 => "C major"
       case 1 => "G major"
       case 2 => "D major"
